@@ -1,0 +1,23 @@
+{
+  "name": "exercicios-ts-aula",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Samuelwt4/Exercicios-ts-aula.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Samuelwt4/Exercicios-ts-aula/issues"
+  },
+  "homepage": "https://github.com/Samuelwt4/Exercicios-ts-aula#readme",
+  "dependencies": {
+    "typescript": "^6.0.2"
+  }
+}
